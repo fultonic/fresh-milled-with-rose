@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fresh-milled with Rose</title>
+  <meta name="claude:search" content="A one-page landing site for a small home bakery selling fresh-milled bread and cookies. Visitors scroll through warm, photo-led sections, browse a short menu, and place an order with a simple form. Rose pink and deep rye brown with big photographs, like a cozy farmhouse bakery website.">
+  <meta name="description" content="Bread and cookies baked at home with flour we mill fresh every week. Order for pickup or local delivery.">
+
+  <!-- Fonts from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- All the colours, fonts and spacing live in style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar">
+    <a class="logo" href="#top">Fresh-milled <span>with Rose</span></a>
+    <nav>
+      <a href="#story">Our story</a>
+      <a href="#menu">Menu</a>
+      <a href="#order" class="btn small">Order</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO (big first photo) ============
+       To change the photo: replace images/hero.jpg with your own (same file name). -->
+  <section class="hero" id="top">
+    <img src="images/hero.jpg" alt="A family sharing a warm loaf of bread around the kitchen table">
+    <div class="hero-text">
+      <h1>Bread and cookies from our kitchen to your table</h1>
+      <p>Baked at home with whole grains we mill fresh each week, so every loaf tastes the way bread used to.</p>
+      <a href="#order" class="btn">Place an order</a>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="story" id="story">
+    <img src="images/story.jpg" alt="Rose folding dough in a sunny kitchen">
+    <div>
+      <h2>Why we mill our own flour</h2>
+      <p>Flour starts to lose flavor and nutrients soon after it's milled. So we buy whole wheat berries, grind them in our kitchen the day we bake, and turn them into bread while the flour is still fresh and fragrant.</p>
+      <p>Everything is made in small batches in our home, by our family, for yours. No preservatives, nothing you can't pronounce: just grain, water, salt, a little honey and a lot of patience.</p>
+      <ul class="facts">
+        <li><strong>Milled</strong> the day we bake</li>
+        <li><strong>Small</strong> weekly batches</li>
+        <li><strong>Local</strong> pickup or delivery</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============
+       Each product is one <article>. Copy one to add a product, delete one to remove it.
+       Prices are sample prices: change them to your own. -->
+  <section class="menu" id="menu">
+    <h2>This week's menu</h2>
+    <p class="note">Sample products and prices for this test site.</p>
+    <div class="grid">
+      <article>
+        <img src="images/sourdough.jpg" alt="Sliced sourdough loaf">
+        <h3>Fresh-milled sourdough</h3>
+        <p>Crackly crust, tender crumb, slow-fermented for two days.</p>
+        <span class="price">$12</span>
+      </article>
+      <article>
+        <img src="images/sandwich.jpg" alt="Honey whole wheat sandwich loaf">
+        <h3>Honey whole wheat sandwich loaf</h3>
+        <p>Soft and sliceable, the one the kids ask for.</p>
+        <span class="price">$10</span>
+      </article>
+      <article>
+        <img src="images/cinnamon.jpg" alt="Cinnamon raisin swirl loaf">
+        <h3>Cinnamon raisin swirl</h3>
+        <p>Sweet swirls of cinnamon. Made for Saturday toast.</p>
+        <span class="price">$13</span>
+      </article>
+      <article>
+        <img src="images/chocchip.jpg" alt="Stack of chocolate chip cookies">
+        <h3>Chocolate chip cookies</h3>
+        <p>Brown butter, dark chocolate, sea salt. Half dozen.</p>
+        <span class="price">$9</span>
+      </article>
+      <article>
+        <img src="images/oatmeal.jpg" alt="Oatmeal cookies on a cooling rack">
+        <h3>Oatmeal cookies</h3>
+        <p>Chewy, hearty, lightly spiced. Half dozen.</p>
+        <span class="price">$8</span>
+      </article>
+      <article>
+        <img src="images/sampler.jpg" alt="Sampler box tied with string">
+        <h3>Sampler box</h3>
+        <p>One sourdough, one sandwich loaf and a dozen mixed cookies.</p>
+        <span class="price">$38</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PHOTO STRIP ============ -->
+  <section class="life">
+    <h2>Made for slow mornings and full tables</h2>
+    <div class="strip">
+      <img src="images/life-1.jpg" alt="Kids sneaking cookies off the counter">
+      <img src="images/life-2.jpg" alt="Toast and jam at Sunday breakfast">
+      <img src="images/life-3.jpg" alt="Grain mill and wheat berries on the counter">
+      <img src="images/life-4.jpg" alt="Handing a loaf to a neighbor at the door">
+    </div>
+  </section>
+
+  <!-- ============ ORDER FORM ============
+       This form sends orders by email through Formspree (formspree.io).
+       Step 1: make a free Formspree account and create a form.
+       Step 2: Formspree gives you an address like https://formspree.io/f/abcdwxyz
+       Step 3: paste it in place of https://formspree.io/f/YOUR_FORM_ID below. -->
+  <section class="order" id="order">
+    <div class="order-intro">
+      <h2>Place an order</h2>
+      <ol class="steps">
+        <li><strong>Choose</strong> your bread and cookies below.</li>
+        <li><strong>We confirm</strong> by email within a day, with your total.</li>
+        <li><strong>Pick up</strong> or get it delivered on Friday or Saturday.</li>
+      </ol>
+      <p>Orders close Wednesday night for that week's bake.</p>
+    </div>
+
+    <form id="order-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <fieldset>
+        <legend>What would you like?</legend>
+        <div class="qty"><label for="q1">Fresh-milled sourdough <small>$12</small></label><input id="q1" name="Sourdough" type="number" min="0" max="10" value="0"></div>
+        <div class="qty"><label for="q2">Honey whole wheat loaf <small>$10</small></label><input id="q2" name="Honey whole wheat" type="number" min="0" max="10" value="0"></div>
+        <div class="qty"><label for="q3">Cinnamon raisin swirl <small>$13</small></label><input id="q3" name="Cinnamon raisin" type="number" min="0" max="10" value="0"></div>
+        <div class="qty"><label for="q4">Chocolate chip cookies, half dozen <small>$9</small></label><input id="q4" name="Chocolate chip cookies" type="number" min="0" max="10" value="0"></div>
+        <div class="qty"><label for="q5">Oatmeal cookies, half dozen <small>$8</small></label><input id="q5" name="Oatmeal cookies" type="number" min="0" max="10" value="0"></div>
+        <div class="qty"><label for="q6">Sampler box <small>$38</small></label><input id="q6" name="Sampler box" type="number" min="0" max="10" value="0"></div>
+        <p class="total">Estimated total: <strong id="total">$0</strong></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your details</legend>
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label>
+        <div class="choice">
+          <span>How would you like to get it?</span>
+          <label><input type="radio" name="delivery" value="Pickup" checked> Pickup</label>
+          <label><input type="radio" name="delivery" value="Local delivery"> Local delivery</label>
+        </div>
+        <label>Preferred day
+          <select name="day">
+            <option>Friday</option>
+            <option>Saturday</option>
+          </select>
+        </label>
+        <label>Anything else? (allergies, gift note)<textarea name="notes" rows="3"></textarea></label>
+      </fieldset>
+
+      <button type="submit" class="btn">Send my order</button>
+      <p id="form-status" role="status"></p>
+    </form>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <p class="logo">Fresh-milled <span>with Rose</span></p>
+    <p>A home bakery. Pickup by arrangement, delivery nearby.</p>
+    <p>Questions? Email <a href="mailto:hello@example.com">hello@example.com</a></p>
+  </footer>
+
+  <!-- ============ A LITTLE SCRIPT ============
+       1. Adds up the estimated total as people change quantities.
+       2. Checks they picked at least one item.
+       3. Shows a friendly message instead of leaving the page. -->
+  <script>
+  {
+    const form = document.getElementById('order-form');
+    const qtys = form.querySelectorAll('.qty input');
+    const totalEl = document.getElementById('total');
+    const status = document.getElementById('form-status');
+
+    function price(input) {
+      return Number(input.previousElementSibling.querySelector('small').textContent.replace('$', ''));
+    }
+    function updateTotal() {
+      let sum = 0, count = 0;
+      qtys.forEach(q => { const n = Number(q.value) || 0; sum += n * price(q); count += n; });
+      totalEl.textContent = '$' + sum;
+      return count;
+    }
+    qtys.forEach(q => q.addEventListener('input', updateTotal));
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (updateTotal() === 0) { status.textContent = 'Please choose at least one item.'; return; }
+
+      // Not connected to Formspree yet: just show what would happen.
+      if (form.action.includes('YOUR_FORM_ID')) {
+        status.textContent = 'Thanks! (Preview only: this form is not connected yet, so no order was sent.)';
+        return;
+      }
+      status.textContent = 'Sending…';
+      try {
+        const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+        if (!res.ok) throw new Error();
+        form.reset(); updateTotal();
+        status.textContent = 'Thank you! Your order is in. We’ll email you to confirm.';
+      } catch {
+        status.textContent = 'Sorry, something went wrong. Please email us instead.';
+      }
+    });
+  }
+  </script>
+</body>
+</html>
