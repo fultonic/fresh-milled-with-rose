@@ -1,0 +1,7 @@
+# Files that stay in GitHub but are not published on the website
+.git
+README.md
+wrangler.jsonc
+.assetsignore
+.wrangler
+.gitignore

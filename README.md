@@ -33,3 +33,9 @@ Orders then arrive in your email inbox. The free plan covers 50 submissions a mo
 ## Preview on your computer
 
 Double-click `index.html` and it opens in your browser.
+
+## Publishing (Cloudflare)
+
+The site is published by Cloudflare Workers, connected to this GitHub repository. Every change merged into the `main` branch goes live automatically within a minute or two. Pull requests get their own preview link, so you can check a change before merging it.
+
+`wrangler.jsonc` tells Cloudflare how to publish the site, and `.assetsignore` lists files that stay in GitHub but aren't put on the website. The `name` in `wrangler.jsonc` must match the project name in Cloudflare.
