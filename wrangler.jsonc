@@ -1,0 +1,10 @@
+// Tells Cloudflare how to publish this site.
+// It's a plain HTML/CSS site, so there is no build step:
+// Cloudflare just serves the files in this folder.
+{
+  "name": "fresh-milled-with-rose",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "."
+  }
+}
